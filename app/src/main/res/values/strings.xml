@@ -58,4 +58,6 @@
     <string name="onboarding.sign_up.cta_sample" ditto_api_id="onboarding.sign-up.cta-sample">Sign Up</string>
     <string name="onboarding.sign_up.disclaimer_sample" ditto_api_id="onboarding.sign-up.disclaimer-sample">By signing up, you agree to our <xliff:g id="termsAndConditionsLinkSample" example="Terms and Conditions">%1$s</xliff:g></string>
     <string name="onboarding.sign_up.login_message_sample" ditto_api_id="onboarding.sign-up.login-message-sample">Already have an account\?</string>
+    <string name="payments.declined.error_sample" ditto_api_id="payments.declined.error-sample">Your card got declined because you typed it wrong. Do it again properly.</string>
+    <string name="payments.transfer.hint_sample" ditto_api_id="payments.transfer.hint-sample">Utilize this functionality in order to facilitate the initiation of a transfer of funds.</string>
 </resources>
