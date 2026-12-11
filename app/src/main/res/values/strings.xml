@@ -4,198 +4,308 @@
     <string name="cards.label.expiration_sample" ditto_api_id="cards.label.expiration-sample">Expiration</string>
     <string name="cards.offer_sample" ditto_api_id="cards.offer-sample">See personalized recommendations and offers.</string>
     <string name="errors.offline.description_sample" ditto_api_id="errors.offline.description-sample">Sorry, we couldn’t [what the user was trying to do]. Please try again in a few minutes.</string>
-    <string name="errors.offline.header_sample" ditto_api_id="errors.offline.header-sample">Error [what user was trying to do]</string>
-    <string name="home.budget_feedback.description_sample" ditto_api_id="home.budget-feedback.description-sample">You\'re well within all of your budgets. </string>
-    <string name="home.budget_feedback.header_sample" ditto_api_id="home.budget-feedback.header-sample">🎉 Excellent work!</string>
-    <string name="home.cta.create_budget_sample" ditto_api_id="home.cta.create-budget-sample">Create a new budget</string>
-    <string name="home.cta.request_payment_sample" ditto_api_id="home.cta.request-payment-sample">Request a payment</string>
-    <string name="home.cta.send_payment_sample" ditto_api_id="home.cta.send-payment-sample">Send a payment</string>
-    <string name="input.birthday.helper_text_sample" ditto_api_id="input.birthday.helper-text-sample">You must to be 18 or older.</string>
-    <string name="input.birthday.label_sample" ditto_api_id="input.birthday.label-sample">Date of birth</string>
-    <string name="input.birthday.placeholder_sample" ditto_api_id="input.birthday.placeholder-sample">MM/DD/YYYY</string>
-    <string name="input.card_expiration.placeholder_sample" ditto_api_id="input.card-expiration.placeholder-sample">MM/YY</string>
-    <string name="input.confirm_identity.helper_text_sample" ditto_api_id="input.confirm-identity.helper-text-sample">Don’t worry, we won’t run a credit check.</string>
-    <string name="input.confirm_password.label_sample" ditto_api_id="input.confirm-password.label-sample">Confirm password</string>
-    <string name="input.country_of_residence.label_sample" ditto_api_id="input.country-of-residence.label-sample">Country of residence</string>
-    <string name="input.cvv.label_sample" ditto_api_id="input.cvv.label-sample">CVV</string>
-    <string name="input.email.label_sample" ditto_api_id="input.email.label-sample">Email address</string>
-    <string name="input.email.placeholder_sample" ditto_api_id="input.email.placeholder-sample">name\@company.com</string>
-    <string name="input.first_name.label_sample" ditto_api_id="input.first-name.label-sample">First name</string>
-    <string name="input.last_4_ssn.label_sample" ditto_api_id="input.last-4-ssn.label-sample">Last 4 digits of SSN</string>
-    <string name="input.last_name.label_sample" ditto_api_id="input.last-name.label-sample">Last name</string>
-    <string name="input.middle_name.helper_text_sample" ditto_api_id="input.middle-name.helper-text-sample">Only fill this out if it’s shown on your ID.</string>
-    <string name="input.middle_name.label_sample" ditto_api_id="input.middle-name.label-sample">Middle name</string>
-    <string name="input.password.label_sample" ditto_api_id="input.password.label-sample">Password</string>
-    <string name="input.phone_number.placeholder_sample" ditto_api_id="input.phone-number.placeholder-sample">(555) 555-5555</string>
-    <string name="input.select.placeholder_sample" ditto_api_id="input.select.placeholder-sample">Select</string>
-    <string name="input.zip_code.label_sample" ditto_api_id="input.zip-code.label-sample">ZIP code</string>
-    <string name="onboarding.account_details.header_sample" ditto_api_id="onboarding.account-details.header-sample">Set up your account details</string>
-    <string name="onboarding.account_details.hint_text_sample" ditto_api_id="onboarding.account-details.hint-text-sample">You’ll use these to log in.</string>
-    <string name="onboarding.confirm_identity.header_sample" ditto_api_id="onboarding.confirm-identity.header-sample">A few more questions</string>
-    <string name="onboarding.cta.back_sample" ditto_api_id="onboarding.cta.back-sample">← Back</string>
-    <string name="onboarding.cta.forgot_password_sample" ditto_api_id="onboarding.cta.forgot-password-sample">Forgot Password\?</string>
-    <string name="onboarding.cta.next_sample" ditto_api_id="onboarding.cta.next-sample">Next</string>
-    <string name="onboarding.enter_phone_number.header_sample" ditto_api_id="onboarding.enter-phone-number.header-sample">Thanks, <xliff:g id="userNameSample" example="Lily">%1$s</xliff:g>! What’s your phone number\?</string>
-    <string name="onboarding.information_disclaimer.description_sample" ditto_api_id="onboarding.information-disclaimer.description-sample">We’re required by law to collect this information to confirm your identity. Your details are safely encrypted and will never be shared with unauthorized entities.</string>
-    <string name="onboarding.information_disclaimer.header_sample" ditto_api_id="onboarding.information-disclaimer.header-sample">Why do we need this information\?</string>
-    <string name="onboarding.link_bank.disclaimer_sample" ditto_api_id="onboarding.link-bank.disclaimer-sample">We never store your bank details in full. We’re a licensed provider of money transfer services (NMLS ID: <xliff:g id="nmlsIdSample" example="004532">%1$s</xliff:g>).</string>
-    <string name="onboarding.link_bank.h2_sample" ditto_api_id="onboarding.link-bank.h2-sample">Add a bank account so you can send and receive payments.</string>
-    <string name="onboarding.link_bank.header_sample" ditto_api_id="onboarding.link-bank.header-sample">Link a bank using your debit card</string>
-    <string name="onboarding.log_in.header_sample" ditto_api_id="onboarding.log-in.header-sample">Log In</string>
-    <string name="onboarding.log_in.sign_up_message_sample" ditto_api_id="onboarding.log-in.sign-up-message-sample">Don’t have an account\?</string>
-    <string name="onboarding.phone_number_verification.didnt_receive_sample" ditto_api_id="onboarding.phone-number-verification.didnt-receive-sample">Didn’t receive it\?</string>
-    <string name="onboarding.phone_number_verification.header_sample" ditto_api_id="onboarding.phone-number-verification.header-sample">Please enter the verification code</string>
-    <string name="onboarding.phone_number_verification.hint_text_sample" ditto_api_id="onboarding.phone-number-verification.hint-text-sample">We sent it to <xliff:g id="userPhoneNumberSample" example="(555) 555-555">%1$s</xliff:g>. It’ll expire in <xliff:g id="verificationCodeExpirationSample" example="10">%2$s</xliff:g> minutes.</string>
+  <string name="profile.error">We couldn’t load your profile details. Please try again.</string>
+  <string name="profile.success">Your profile details are up to date.</string>
+  <string name="profile.helper">You can change your profile details at any time in Settings.</string>
+  <string name="profile.label">Profile name</string>
+  <string name="profile.placeholder">Search profile details</string>
+  <string name="loans.error">We couldn’t load your loans. Please try again.</string>
+  <string name="loans.success">Your loans are up to date.</string>
+  <string name="loans.helper">You can change your loans at any time in Settings.</string>
+  <string name="loans.label">Loans name</string>
+  <string name="loans.placeholder">Search loans</string>
+  <string name="profile.title">Profile</string>
+  <string name="profile.subtitle">Keep track of your profile details in one place.</string>
+  <string name="profile.cta_primary">Add profile details</string>
+  <string name="profile.cta_secondary">Maybe later</string>
+    <string name="travel.title">Travel</string>
+    <string name="travel.subtitle">Keep track of your trips in one place.</string>
+    <string name="travel.cta_primary">Add trips</string>
+    <string name="travel.cta_secondary">Maybe later</string>
+    <string name="travel.empty_state">You don’t have any trips yet.</string>
+    <string name="travel.error">We couldn’t load your trips. Please try again.</string>
+    <string name="travel.success">Your trips are up to date.</string>
+    <string name="travel.helper">You can change your trips at any time in Settings.</string>
+    <string name="travel.label">Travel name</string>
+    <string name="travel.placeholder">Search trips</string>
+  <string name="profile.empty_state">You don’t have any profile details yet.</string>
+  <string name="investments.error">We couldn’t load your investments. Please try again.</string>
+  <string name="investments.success">Your investments are up to date.</string>
+  <string name="investments.helper">You can change your investments at any time in Settings.</string>
+  <string name="investments.label">Investments name</string>
+  <string name="investments.placeholder">Search investments</string>
+  <string name="loans.title">Loans</string>
+  <string name="loans.subtitle">Keep track of your loans in one place.</string>
+  <string name="loans.cta_primary">Add loans</string>
+  <string name="loans.cta_secondary">Maybe later</string>
+  <string name="loans.empty_state">You don’t have any loans yet.</string>
+  <string name="bills.title">Bills</string>
+  <string name="bills.cta_secondary">Maybe later</string>
+  <string name="bills.success">Your bills are up to date.</string>
+  <string name="bills.label">Bills name</string>
+  <string name="bills.placeholder">Search bills</string>
+  <string name="investments.title">Investments</string>
+  <string name="investments.subtitle">Keep track of your investments in one place.</string>
+    <string name="crypto.title">Crypto</string>
+    <string name="crypto.subtitle">Keep track of your crypto assets in one place.</string>
+    <string name="crypto.cta_primary">Add crypto assets</string>
+    <string name="crypto.cta_secondary">Maybe later</string>
+    <string name="crypto.empty_state">You don’t have any crypto assets yet.</string>
+    <string name="crypto.error">We couldn’t load your crypto assets. Please try again.</string>
+    <string name="crypto.success">Your crypto assets are up to date.</string>
+    <string name="crypto.helper">You can change your crypto assets at any time in Settings.</string>
+    <string name="crypto.label">Crypto name</string>
+    <string name="crypto.placeholder">Search crypto assets</string>
+  <string name="investments.cta_primary">Add investments</string>
+  <string name="investments.cta_secondary">Maybe later</string>
+  <string name="investments.empty_state">You don’t have any investments yet.</string>
+  <string name="statements.title">Statements</string>
+  <string name="statements.cta_secondary">Maybe later</string>
+  <string name="statements.success">Your statements are up to date.</string>
+  <string name="statements.label">Statements name</string>
+  <string name="statements.placeholder">Search statements</string>
+  <string name="security.title">Security</string>
+  <string name="security.cta_secondary">Maybe later</string>
     <plurals name="onboarding.phone_number_verification.hint_text_sample" ditto_api_id="onboarding.phone-number-verification.hint-text-sample">
         <item quantity="other">We sent it to <xliff:g id="userPhoneNumberSample__1" example="(555) 555-555">%1$s</xliff:g>. It’ll expire in <xliff:g id="verificationCodeExpirationSample__1" example="10">%2$s</xliff:g> minutes.</item>
         <item quantity="one">We sent it to <xliff:g id="userPhoneNumberSample__2" example="(555) 555-555">%1$s</xliff:g>. It’ll expire in <xliff:g id="verificationCodeExpirationSample__2" example="10">%2$s</xliff:g> minute.</item>
     </plurals>
-    <string name="onboarding.phone_number_verification.resend_sample" ditto_api_id="onboarding.phone-number-verification.resend-sample">Resend code</string>
-    <string name="onboarding.phone_number.disclosure_sample" ditto_api_id="onboarding.phone-number.disclosure-sample">By providing your phone number, you consent to receiving a verification text message. Standard text messaging rates may apply based on your mobile carrier. Your number will be kept confidential and won\'t be used for any other purposes without your explicit consent.</string>
-    <string name="onboarding.phone_number.h2_sample" ditto_api_id="onboarding.phone-number.h2-sample">We’ll confirm it by sending a text.</string>
-    <string name="onboarding.profile.header_sample" ditto_api_id="onboarding.profile.header-sample">Tell us about you</string>
-    <string name="onboarding.profile.id_disclaimer_sample" ditto_api_id="onboarding.profile.id-disclaimer-sample">Please enter your info exactly as it appears on your ID. We may need to ask you for ID verification later.</string>
-    <string name="onboarding.sign_up.cta_sample" ditto_api_id="onboarding.sign-up.cta-sample">Sign Up</string>
-    <string name="onboarding.sign_up.disclaimer_sample" ditto_api_id="onboarding.sign-up.disclaimer-sample">By signing up, you agree to our <xliff:g id="termsAndConditionsLinkSample" example="Terms and Conditions">%1$s</xliff:g></string>
-    <string name="onboarding.sign_up.login_message_sample" ditto_api_id="onboarding.sign-up.login-message-sample">Already have an account\?</string>
-    <string name="transfers.title">Transfers</string>
-    <string name="transfers.subtitle">Keep track of your transfers in one place.</string>
-    <string name="transfers.cta_primary">Add transfers</string>
-    <string name="transfers.cta_secondary">Maybe later</string>
-    <string name="transfers.empty_state">You don’t have any transfers yet.</string>
-    <string name="transfers.error">We couldn’t load your transfers. Please try again.</string>
-    <string name="transfers.success">Your transfers are up to date.</string>
-    <string name="transfers.helper">You can change your transfers at any time in Settings.</string>
-    <string name="transfers.label">Transfers name</string>
-    <string name="transfers.placeholder">Search transfers</string>
-    <string name="savings.title">Savings</string>
-    <string name="savings.subtitle">Keep track of your savings goals in one place.</string>
-    <string name="savings.cta_primary">Add savings goals</string>
-    <string name="savings.cta_secondary">Maybe later</string>
-    <string name="savings.empty_state">You don’t have any savings goals yet.</string>
-    <string name="savings.error">We couldn’t load your savings goals. Please try again.</string>
-    <string name="savings.success">Your savings goals are up to date.</string>
-    <string name="savings.helper">You can change your savings goals at any time in Settings.</string>
-    <string name="savings.label">Savings name</string>
-    <string name="savings.placeholder">Search savings goals</string>
-    <string name="cards.title">Cards</string>
-    <string name="cards.subtitle">Keep track of your cards in one place.</string>
-    <string name="cards.cta_primary">Add cards</string>
-    <string name="cards.cta_secondary">Maybe later</string>
-    <string name="cards.empty_state">You don’t have any cards yet.</string>
-    <string name="cards.error">We couldn’t load your cards. Please try again.</string>
-    <string name="cards.success">Your cards are up to date.</string>
-    <string name="cards.helper">You can change your cards at any time in Settings.</string>
-    <string name="cards.label">Cards name</string>
-    <string name="cards.placeholder">Search cards</string>
-    <string name="budgets.title">Budgets</string>
-    <string name="budgets.subtitle">Keep track of your budgets in one place.</string>
-    <string name="budgets.cta_primary">Add budgets</string>
-    <string name="budgets.cta_secondary">Maybe later</string>
-    <string name="budgets.empty_state">You don’t have any budgets yet.</string>
-    <string name="budgets.error">We couldn’t load your budgets. Please try again.</string>
-    <string name="budgets.success">Your budgets are up to date.</string>
-    <string name="budgets.helper">You can change your budgets at any time in Settings.</string>
-    <string name="budgets.label">Budgets name</string>
-    <string name="budgets.placeholder">Search budgets</string>
-    <string name="notifications.title">Notifications</string>
-    <string name="notifications.subtitle">Keep track of your notifications in one place.</string>
-    <string name="notifications.cta_primary">Add notifications</string>
-    <string name="notifications.cta_secondary">Maybe later</string>
-    <string name="notifications.empty_state">You don’t have any notifications yet.</string>
-    <string name="notifications.error">We couldn’t load your notifications. Please try again.</string>
-    <string name="notifications.success">Your notifications are up to date.</string>
-    <string name="notifications.helper">You can change your notifications at any time in Settings.</string>
-    <string name="notifications.label">Notifications name</string>
-    <string name="notifications.placeholder">Search notifications</string>
-    <string name="settings.title">Settings</string>
-    <string name="settings.subtitle">Keep track of your preferences in one place.</string>
-    <string name="settings.cta_primary">Add preferences</string>
-    <string name="settings.cta_secondary">Maybe later</string>
-    <string name="settings.empty_state">You don’t have any preferences yet.</string>
-    <string name="settings.error">We couldn’t load your preferences. Please try again.</string>
-    <string name="settings.success">Your preferences are up to date.</string>
-    <string name="settings.helper">You can change your preferences at any time in Settings.</string>
-    <string name="settings.label">Settings name</string>
-    <string name="settings.placeholder">Search preferences</string>
-    <string name="support.title">Support</string>
-    <string name="support.subtitle">Keep track of your support requests in one place.</string>
-    <string name="support.cta_primary">Add support requests</string>
-    <string name="support.cta_secondary">Maybe later</string>
-    <string name="support.empty_state">You don’t have any support requests yet.</string>
-    <string name="support.error">We couldn’t load your support requests. Please try again.</string>
-    <string name="support.success">Your support requests are up to date.</string>
-    <string name="support.helper">You can change your support requests at any time in Settings.</string>
-    <string name="support.label">Support name</string>
-    <string name="support.placeholder">Search support requests</string>
-    <string name="rewards.title">Rewards</string>
-    <string name="rewards.subtitle">Keep track of your rewards in one place.</string>
-    <string name="rewards.cta_primary">Add rewards</string>
-    <string name="rewards.cta_secondary">Maybe later</string>
-    <string name="rewards.empty_state">You don’t have any rewards yet.</string>
-    <string name="rewards.error">We couldn’t load your rewards. Please try again.</string>
-    <string name="rewards.success">Your rewards are up to date.</string>
-    <string name="rewards.helper">You can change your rewards at any time in Settings.</string>
-    <string name="rewards.label">Rewards name</string>
-    <string name="rewards.placeholder">Search rewards</string>
-    <string name="statements.title">Statements</string>
-    <string name="statements.subtitle">Keep track of your statements in one place.</string>
-    <string name="statements.cta_primary">Add statements</string>
-    <string name="statements.cta_secondary">Maybe later</string>
-    <string name="statements.empty_state">You don’t have any statements yet.</string>
-    <string name="statements.error">We couldn’t load your statements. Please try again.</string>
-    <string name="statements.success">Your statements are up to date.</string>
-    <string name="statements.helper">You can change your statements at any time in Settings.</string>
-    <string name="statements.label">Statements name</string>
-    <string name="statements.placeholder">Search statements</string>
-    <string name="security.title">Security</string>
-    <string name="security.subtitle">Keep track of your security settings in one place.</string>
-    <string name="security.cta_primary">Add security settings</string>
-    <string name="security.cta_secondary">Maybe later</string>
-    <string name="security.empty_state">You don’t have any security settings yet.</string>
-    <string name="security.error">We couldn’t load your security settings. Please try again.</string>
-    <string name="security.success">Your security settings are up to date.</string>
-    <string name="security.helper">You can change your security settings at any time in Settings.</string>
-    <string name="security.label">Security name</string>
-    <string name="security.placeholder">Search security settings</string>
-    <string name="bills.title">Bills</string>
-    <string name="bills.subtitle">Keep track of your bills in one place.</string>
-    <string name="bills.cta_primary">Add bills</string>
-    <string name="bills.cta_secondary">Maybe later</string>
-    <string name="bills.empty_state">You don’t have any bills yet.</string>
-    <string name="bills.error">We couldn’t load your bills. Please try again.</string>
-    <string name="bills.success">Your bills are up to date.</string>
-    <string name="bills.helper">You can change your bills at any time in Settings.</string>
-    <string name="bills.label">Bills name</string>
-    <string name="bills.placeholder">Search bills</string>
-    <string name="investments.title">Investments</string>
-    <string name="investments.subtitle">Keep track of your investments in one place.</string>
-    <string name="investments.cta_primary">Add investments</string>
-    <string name="investments.cta_secondary">Maybe later</string>
-    <string name="investments.empty_state">You don’t have any investments yet.</string>
-    <string name="investments.error">We couldn’t load your investments. Please try again.</string>
-    <string name="investments.success">Your investments are up to date.</string>
-    <string name="investments.helper">You can change your investments at any time in Settings.</string>
-    <string name="investments.label">Investments name</string>
-    <string name="investments.placeholder">Search investments</string>
-    <string name="loans.title">Loans</string>
-    <string name="loans.subtitle">Keep track of your loans in one place.</string>
-    <string name="loans.cta_primary">Add loans</string>
-    <string name="loans.cta_secondary">Maybe later</string>
-    <string name="loans.empty_state">You don’t have any loans yet.</string>
-    <string name="loans.error">We couldn’t load your loans. Please try again.</string>
-    <string name="loans.success">Your loans are up to date.</string>
-    <string name="loans.helper">You can change your loans at any time in Settings.</string>
-    <string name="loans.label">Loans name</string>
-    <string name="loans.placeholder">Search loans</string>
-    <string name="profile.title">Profile</string>
-    <string name="profile.subtitle">Keep track of your profile details in one place.</string>
-    <string name="profile.cta_primary">Add profile details</string>
-    <string name="profile.cta_secondary">Maybe later</string>
-    <string name="profile.empty_state">You don’t have any profile details yet.</string>
-    <string name="profile.error">We couldn’t load your profile details. Please try again.</string>
-    <string name="profile.success">Your profile details are up to date.</string>
-    <string name="profile.helper">You can change your profile details at any time in Settings.</string>
-    <string name="profile.label">Profile name</string>
-    <string name="profile.placeholder">Search profile details</string>
+  <string name="security.success">Your security settings are up to date.</string>
+  <string name="security.label">Security name</string>
+  <string name="security.placeholder">Search security settings</string>
+  <string name="support.title">Support</string>
+    <string name="gifts.title">Gifts</string>
+    <string name="gifts.subtitle">Keep track of your gift cards in one place.</string>
+    <string name="gifts.cta_primary">Add gift cards</string>
+    <string name="gifts.cta_secondary">Maybe later</string>
+    <string name="gifts.empty_state">You don’t have any gift cards yet.</string>
+    <string name="gifts.error">We couldn’t load your gift cards. Please try again.</string>
+    <string name="gifts.success">Your gift cards are up to date.</string>
+    <string name="gifts.helper">You can change your gift cards at any time in Settings.</string>
+    <string name="gifts.label">Gifts name</string>
+    <string name="gifts.placeholder">Search gift cards</string>
+  <string name="support.cta_secondary">Maybe later</string>
+  <string name="support.success">Your support requests are up to date.</string>
+  <string name="support.label">Support name</string>
+  <string name="support.placeholder">Search support requests</string>
+  <string name="rewards.title">Rewards</string>
+    <string name="transfers.subtitle">Keep an eye on your transfers in one place.</string>
+    <string name="transfers.cta_primary">Create new transfers</string>
+  <string name="rewards.cta_secondary">Maybe later</string>
+    <string name="transfers.empty_state">Theres no transfers yet.</string>
+    <string name="transfers.error">Error: Failed to load your transfers.!!</string>
+  <string name="rewards.success">Your rewards are up to date.</string>
+    <string name="transfers.helper">You can change your transfers anytime in settings.</string>
+  <string name="rewards.label">Rewards name</string>
+  <string name="rewards.placeholder">Search rewards</string>
+  <string name="notifications.title">Notifications</string>
+    <string name="savings.subtitle">Keep an eye on your savings goals in one place.</string>
+    <string name="savings.cta_primary">Create new savings goals</string>
+  <string name="notifications.cta_secondary">Maybe later</string>
+    <string name="taxes.title">Taxes</string>
+    <string name="taxes.subtitle">Keep track of your tax documents in one place.</string>
+    <string name="taxes.cta_primary">Add tax documents</string>
+    <string name="taxes.cta_secondary">Maybe later</string>
+    <string name="taxes.empty_state">You don’t have any tax documents yet.</string>
+    <string name="taxes.error">We couldn’t load your tax documents. Please try again.</string>
+    <string name="taxes.success">Your tax documents are up to date.</string>
+    <string name="taxes.helper">You can change your tax documents at any time in Settings.</string>
+    <string name="taxes.label">Taxes name</string>
+    <string name="taxes.placeholder">Search tax documents</string>
+    <string name="savings.empty_state">Theres no savings goals yet.</string>
+    <string name="savings.error">Error: Failed to load your savings goals.!!</string>
+  <string name="notifications.success">Your notifications are up to date.</string>
+    <string name="savings.helper">You can change your savings goals anytime in settings.</string>
+  <string name="notifications.label">Notifications name</string>
+  <string name="notifications.placeholder">Search notifications</string>
+  <string name="settings.title">Settings</string>
+    <string name="cards.subtitle">Keep an eye on your cards in one place.</string>
+    <string name="cards.cta_primary">Create new cards</string>
+  <string name="settings.cta_secondary">Maybe later</string>
+    <string name="cards.empty_state">Theres no cards yet.</string>
+    <string name="cards.error">Error: Failed to load your cards.!!</string>
+  <string name="settings.success">Your preferences are up to date.</string>
+    <string name="cards.helper">You can change your cards anytime in settings.</string>
+  <string name="settings.label">Settings name</string>
+  <string name="settings.placeholder">Search preferences</string>
+  <string name="cards.title">Cards</string>
+    <string name="budgets.subtitle">Keep an eye on your budgets in one place.</string>
+    <string name="family.title">Family</string>
+    <string name="family.subtitle">Keep track of your family members in one place.</string>
+    <string name="family.cta_primary">Add family members</string>
+    <string name="family.cta_secondary">Maybe later</string>
+    <string name="family.empty_state">You don’t have any family members yet.</string>
+    <string name="family.error">We couldn’t load your family members. Please try again.</string>
+    <string name="family.success">Your family members are up to date.</string>
+    <string name="family.helper">You can change your family members at any time in Settings.</string>
+    <string name="family.label">Family name</string>
+    <string name="family.placeholder">Search family members</string>
+    <string name="budgets.cta_primary">Create new budgets</string>
+  <string name="cards.cta_secondary">Maybe later</string>
+    <string name="budgets.empty_state">Theres no budgets yet.</string>
+    <string name="budgets.error">Error: Failed to load your budgets.!!</string>
+  <string name="cards.success">Your cards are up to date.</string>
+    <string name="budgets.helper">You can change your budgets anytime in settings.</string>
+  <string name="cards.label">Cards name</string>
+  <string name="cards.placeholder">Search cards</string>
+  <string name="budgets.title">Budgets</string>
+    <string name="notifications.subtitle">Keep an eye on your notifications in one place.</string>
+    <string name="notifications.cta_primary">Create new notifications</string>
+  <string name="budgets.cta_secondary">Maybe later</string>
+    <string name="notifications.empty_state">Theres no notifications yet.</string>
+    <string name="notifications.error">Error: Failed to load your notifications.!!</string>
+  <string name="budgets.success">Your budgets are up to date.</string>
+    <string name="notifications.helper">You can change your notifications anytime in settings.</string>
+  <string name="budgets.label">Budgets name</string>
+  <string name="budgets.placeholder">Search budgets</string>
+    <string name="business.title">Business</string>
+    <string name="business.subtitle">Keep track of your business accounts in one place.</string>
+    <string name="business.cta_primary">Add business accounts</string>
+    <string name="business.cta_secondary">Maybe later</string>
+    <string name="business.empty_state">You don’t have any business accounts yet.</string>
+    <string name="business.error">We couldn’t load your business accounts. Please try again.</string>
+    <string name="business.success">Your business accounts are up to date.</string>
+    <string name="business.helper">You can change your business accounts at any time in Settings.</string>
+    <string name="business.label">Business name</string>
+    <string name="business.placeholder">Search business accounts</string>
+  <string name="transfers.title">Transfers</string>
+    <string name="settings.subtitle">Keep an eye on your preferences in one place.</string>
+    <string name="settings.cta_primary">Create new preferences</string>
+  <string name="transfers.cta_secondary">Maybe later</string>
+    <string name="settings.empty_state">Theres no preferences yet.</string>
+    <string name="settings.error">Error: Failed to load your preferences.!!</string>
+  <string name="transfers.success">Your transfers are up to date.</string>
+    <string name="settings.helper">You can change your preferences anytime in settings.</string>
+  <string name="transfers.label">Transfers name</string>
+  <string name="transfers.placeholder">Search transfers</string>
+  <string name="savings.title">Savings</string>
+    <string name="support.subtitle">Keep an eye on your support requests in one place.</string>
+    <string name="support.cta_primary">Create new support requests</string>
+  <string name="savings.cta_secondary">Maybe later</string>
+    <string name="support.empty_state">Theres no support requests yet.</string>
+    <string name="support.error">Error: Failed to load your support requests.!!</string>
+  <string name="savings.success">Your savings goals are up to date.</string>
+    <string name="support.helper">You can change your support requests anytime in settings.</string>
+    <string name="insurance.title">Insurance</string>
+    <string name="insurance.subtitle">Keep track of your policies in one place.</string>
+    <string name="insurance.cta_primary">Add policies</string>
+    <string name="insurance.cta_secondary">Maybe later</string>
+    <string name="insurance.empty_state">You don’t have any policies yet.</string>
+    <string name="insurance.error">We couldn’t load your policies. Please try again.</string>
+    <string name="insurance.success">Your policies are up to date.</string>
+    <string name="insurance.helper">You can change your policies at any time in Settings.</string>
+    <string name="insurance.label">Insurance name</string>
+    <string name="insurance.placeholder">Search policies</string>
+  <string name="savings.label">Savings name</string>
+  <string name="savings.placeholder">Search savings goals</string>
+  <string name="onboarding.phone_number_verification.header_sample" ditto_api_id="onboarding.phone-number-verification.header-sample">Please enter the verification code</string>
+    <string name="rewards.subtitle">Keep an eye on your rewards in one place.</string>
+    <string name="rewards.cta_primary">Create new rewards</string>
+  <string name="onboarding.phone_number_verification.hint_text_sample" ditto_api_id="onboarding.phone-number-verification.hint-text-sample">We sent it to <xliff:g id="userPhoneNumberSample" example="(555) 555-555">%1$s</xliff:g>. It’ll expire in <xliff:g id="verificationCodeExpirationSample" example="10">%2$s</xliff:g> minutes.</string>
+    <string name="rewards.empty_state">Theres no rewards yet.</string>
+    <string name="rewards.error">Error: Failed to load your rewards.!!</string>
+  <string name="onboarding.phone_number_verification.resend_sample" ditto_api_id="onboarding.phone-number-verification.resend-sample">Resend code</string>
+    <string name="rewards.helper">You can change your rewards anytime in settings.</string>
+  <string name="onboarding.phone_number.disclosure_sample" ditto_api_id="onboarding.phone-number.disclosure-sample">By providing your phone number, you consent to receiving a verification text message. Standard text messaging rates may apply based on your mobile carrier. Your number will be kept confidential and won\'t be used for any other purposes without your explicit consent.</string>
+  <string name="onboarding.phone_number.h2_sample" ditto_api_id="onboarding.phone-number.h2-sample">We’ll confirm it by sending a text.</string>
+  <string name="onboarding.profile.header_sample" ditto_api_id="onboarding.profile.header-sample">Tell us about you</string>
+    <string name="statements.subtitle">Keep an eye on your statements in one place.</string>
+    <string name="statements.cta_primary">Create new statements</string>
+  <string name="onboarding.profile.id_disclaimer_sample" ditto_api_id="onboarding.profile.id-disclaimer-sample">Please enter your info exactly as it appears on your ID. We may need to ask you for ID verification later.</string>
+    <string name="statements.empty_state">Theres no statements yet.</string>
+    <string name="statements.error">Error: Failed to load your statements.!!</string>
+    <string name="referrals.title">Referrals</string>
+    <string name="referrals.subtitle">Keep track of your referrals in one place.</string>
+    <string name="referrals.cta_primary">Add referrals</string>
+    <string name="referrals.cta_secondary">Maybe later</string>
+    <string name="referrals.empty_state">You don’t have any referrals yet.</string>
+    <string name="referrals.error">We couldn’t load your referrals. Please try again.</string>
+    <string name="referrals.success">Your referrals are up to date.</string>
+    <string name="referrals.helper">You can change your referrals at any time in Settings.</string>
+    <string name="referrals.label">Referrals name</string>
+    <string name="referrals.placeholder">Search referrals</string>
+  <string name="onboarding.sign_up.cta_sample" ditto_api_id="onboarding.sign-up.cta-sample">Sign Up</string>
+    <string name="statements.helper">You can change your statements anytime in settings.</string>
+  <string name="onboarding.sign_up.disclaimer_sample" ditto_api_id="onboarding.sign-up.disclaimer-sample">By signing up, you agree to our <xliff:g id="termsAndConditionsLinkSample" example="Terms and Conditions">%1$s</xliff:g></string>
+  <string name="onboarding.sign_up.login_message_sample" ditto_api_id="onboarding.sign-up.login-message-sample">Already have an account\?</string>
+  <string name="onboarding.cta.next_sample" ditto_api_id="onboarding.cta.next-sample">Next</string>
+    <string name="security.subtitle">Keep an eye on your security settings in one place.</string>
+    <string name="security.cta_primary">Create new security settings</string>
+  <string name="onboarding.enter_phone_number.header_sample" ditto_api_id="onboarding.enter-phone-number.header-sample">Thanks, <xliff:g id="userNameSample" example="Lily">%1$s</xliff:g>! What’s your phone number\?</string>
+    <string name="security.empty_state">Theres no security settings yet.</string>
+    <string name="security.error">Error: Failed to load your security settings.!!</string>
+  <string name="onboarding.information_disclaimer.description_sample" ditto_api_id="onboarding.information-disclaimer.description-sample">We’re required by law to collect this information to confirm your identity. Your details are safely encrypted and will never be shared with unauthorized entities.</string>
+    <string name="security.helper">You can change your security settings anytime in settings.</string>
+  <string name="onboarding.information_disclaimer.header_sample" ditto_api_id="onboarding.information-disclaimer.header-sample">Why do we need this information\?</string>
+  <string name="onboarding.link_bank.disclaimer_sample" ditto_api_id="onboarding.link-bank.disclaimer-sample">We never store your bank details in full. We’re a licensed provider of money transfer services (NMLS ID: <xliff:g id="nmlsIdSample" example="004532">%1$s</xliff:g>).</string>
+  <string name="onboarding.link_bank.h2_sample" ditto_api_id="onboarding.link-bank.h2-sample">Add a bank account so you can send and receive payments.</string>
+    <string name="bills.subtitle">Keep an eye on your bills in one place.</string>
+    <string name="bills.cta_primary">Create new bills</string>
+  <string name="onboarding.link_bank.header_sample" ditto_api_id="onboarding.link-bank.header-sample">Link a bank using your debit card</string>
+    <string name="goals.title">Goals</string>
+    <string name="goals.subtitle">Keep track of your goals in one place.</string>
+    <string name="goals.cta_primary">Add goals</string>
+    <string name="goals.cta_secondary">Maybe later</string>
+    <string name="goals.empty_state">You don’t have any goals yet.</string>
+    <string name="goals.error">We couldn’t load your goals. Please try again.</string>
+    <string name="goals.success">Your goals are up to date.</string>
+    <string name="goals.helper">You can change your goals at any time in Settings.</string>
+    <string name="goals.label">Goals name</string>
+    <string name="goals.placeholder">Search goals</string>
+    <string name="bills.empty_state">Theres no bills yet.</string>
+    <string name="bills.error">Error: Failed to load your bills.!!</string>
+  <string name="onboarding.log_in.header_sample" ditto_api_id="onboarding.log-in.header-sample">Log In</string>
+    <string name="bills.helper">You can change your bills anytime in settings.</string>
+  <string name="onboarding.log_in.sign_up_message_sample" ditto_api_id="onboarding.log-in.sign-up-message-sample">Don’t have an account\?</string>
+  <string name="onboarding.phone_number_verification.didnt_receive_sample" ditto_api_id="onboarding.phone-number-verification.didnt-receive-sample">Didn’t receive it\?</string>
+  <string name="input.middle_name.label_sample" ditto_api_id="input.middle-name.label-sample">Middle name</string>
+  <string name="input.password.label_sample" ditto_api_id="input.password.label-sample">Password</string>
+  <string name="input.phone_number.placeholder_sample" ditto_api_id="input.phone-number.placeholder-sample">(555) 555-5555</string>
+  <string name="input.select.placeholder_sample" ditto_api_id="input.select.placeholder-sample">Select</string>
+  <string name="input.zip_code.label_sample" ditto_api_id="input.zip-code.label-sample">ZIP code</string>
+  <string name="onboarding.account_details.header_sample" ditto_api_id="onboarding.account-details.header-sample">Set up your account details</string>
+  <string name="onboarding.account_details.hint_text_sample" ditto_api_id="onboarding.account-details.hint-text-sample">You’ll use these to log in.</string>
+  <string name="onboarding.confirm_identity.header_sample" ditto_api_id="onboarding.confirm-identity.header-sample">A few more questions</string>
+  <string name="onboarding.cta.back_sample" ditto_api_id="onboarding.cta.back-sample">← Back</string>
+  <string name="onboarding.cta.forgot_password_sample" ditto_api_id="onboarding.cta.forgot-password-sample">Forgot Password\?</string>
+  <string name="input.confirm_identity.helper_text_sample" ditto_api_id="input.confirm-identity.helper-text-sample">Don’t worry, we won’t run a credit check.</string>
+  <string name="input.confirm_password.label_sample" ditto_api_id="input.confirm-password.label-sample">Confirm password</string>
+    <string name="alerts.title">Alerts</string>
+    <string name="alerts.subtitle">Keep track of your alerts in one place.</string>
+    <string name="alerts.cta_primary">Add alerts</string>
+    <string name="alerts.cta_secondary">Maybe later</string>
+    <string name="alerts.empty_state">You don’t have any alerts yet.</string>
+    <string name="alerts.error">We couldn’t load your alerts. Please try again.</string>
+    <string name="alerts.success">Your alerts are up to date.</string>
+    <string name="alerts.helper">You can change your alerts at any time in Settings.</string>
+    <string name="alerts.label">Alerts name</string>
+    <string name="alerts.placeholder">Search alerts</string>
+  <string name="input.country_of_residence.label_sample" ditto_api_id="input.country-of-residence.label-sample">Country of residence</string>
+  <string name="input.cvv.label_sample" ditto_api_id="input.cvv.label-sample">CVV</string>
+  <string name="input.email.label_sample" ditto_api_id="input.email.label-sample">Email address</string>
+  <string name="input.email.placeholder_sample" ditto_api_id="input.email.placeholder-sample">name\@company.com</string>
+  <string name="input.first_name.label_sample" ditto_api_id="input.first-name.label-sample">First name</string>
+  <string name="input.last_4_ssn.label_sample" ditto_api_id="input.last-4-ssn.label-sample">Last 4 digits of SSN</string>
+  <string name="input.last_name.label_sample" ditto_api_id="input.last-name.label-sample">Last name</string>
+  <string name="input.middle_name.helper_text_sample" ditto_api_id="input.middle-name.helper-text-sample">Only fill this out if it’s shown on your ID.</string>
+  <string name="errors.offline.header_sample" ditto_api_id="errors.offline.header-sample">Error [what user was trying to do]</string>
+  <string name="home.budget_feedback.description_sample" ditto_api_id="home.budget-feedback.description-sample">You\'re well within all of your budgets. </string>
+  <string name="home.budget_feedback.header_sample" ditto_api_id="home.budget-feedback.header-sample">🎉 Excellent work!</string>
+  <string name="home.cta.create_budget_sample" ditto_api_id="home.cta.create-budget-sample">Create a new budget</string>
+  <string name="home.cta.request_payment_sample" ditto_api_id="home.cta.request-payment-sample">Request a payment</string>
+  <string name="home.cta.send_payment_sample" ditto_api_id="home.cta.send-payment-sample">Send a payment</string>
+  <string name="input.birthday.helper_text_sample" ditto_api_id="input.birthday.helper-text-sample">You must to be 18 or older.</string>
+  <string name="input.birthday.label_sample" ditto_api_id="input.birthday.label-sample">Date of birth</string>
+  <string name="input.birthday.placeholder_sample" ditto_api_id="input.birthday.placeholder-sample">MM/DD/YYYY</string>
+  <string name="input.card_expiration.placeholder_sample" ditto_api_id="input.card-expiration.placeholder-sample">MM/YY</string>
+    <string name="disputes.title">Disputes</string>
+    <string name="disputes.subtitle">Keep track of your disputes in one place.</string>
+    <string name="disputes.cta_primary">Add disputes</string>
+    <string name="disputes.cta_secondary">Maybe later</string>
+    <string name="disputes.empty_state">You don’t have any disputes yet.</string>
+    <string name="disputes.error">We couldn’t load your disputes. Please try again.</string>
+    <string name="disputes.success">Your disputes are up to date.</string>
+    <string name="disputes.helper">You can change your disputes at any time in Settings.</string>
+    <string name="disputes.label">Disputes name</string>
+    <string name="disputes.placeholder">Search disputes</string>
 </resources>
